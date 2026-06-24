@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mock Interview Platform - Evaluation Results</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AI Interview Prep</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-auth-section">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav-auth-section">
+                <!-- Navigation links dynamic replacement via main.js -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <div class="container py-5">
+        <div class="hero-glow"></div>
+        <div class="hero-glow-2"></div>
+        
+        <!-- Results Heading -->
+        <div class="mb-4 d-flex justify-content-between align-items-center flex-wrap gap-3">
+            <div>
+                <h1 class="text-white fw-bold">Evaluation Results</h1>
+                <p class="text-secondary mb-0">Completed attempt analysis for category: <span class="badge bg-secondary font-monospace" id="result-category">Loading...</span></p>
+            </div>
+            <div>
+                <button class="btn btn-primary btn-lg" id="download-pdf-btn">Download PDF Report</button>
+            </div>
+        </div>
+
+        <!-- Attempt Metadata and Overall Grade -->
+        <div class="row g-4 mb-4">
+            <div class="col-lg-8">
+                <div class="glass-panel p-4 h-100">
+                    <span class="text-primary font-monospace fw-bold small">Attempted Question:</span>
+                    <h3 class="text-white mt-2" id="result-question">Loading question text...</h3>
+                    <p class="text-muted small mt-3 mb-0">Interview Date: <strong id="result-date">Loading...</strong></p>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="glass-panel p-4 h-100 text-center d-flex flex-column justify-content-center align-items-center">
+                    <span class="text-secondary small d-block mb-2">Overall Assessment Rating</span>
+                    <div id="overall-score-badge" class="score-badge high mb-2">0%</div>
+                    <span class="text-muted small">Based on multi-modal evaluations</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scores Breakdown Grid -->
+        <div class="row g-4 mb-5">
+            <!-- Technical Content -->
+            <div class="col">
+                <div class="glass-panel p-4 text-center">
+                    <h6 class="text-secondary mb-3">Technical Answer</h6>
+                    <h2 class="text-white fw-bold" id="tech-score-val">0</h2>
+                    <span class="text-muted small">Keyword matches & NLP</span>
+                </div>
+            </div>
+            <!-- Communication -->
+            <div class="col">
+                <div class="glass-panel p-4 text-center">
+                    <h6 class="text-secondary mb-3">Communication</h6>
+                    <h2 class="text-white fw-bold" id="comm-score-val">0</h2>
+                    <span class="text-muted small">Speech rate & Fluency</span>
+                </div>
+            </div>
+            <!-- Confidence -->
+            <div class="col">
+                <div class="glass-panel p-4 text-center">
+                    <h6 class="text-secondary mb-3">Confidence</h6>
+                    <h2 class="text-white fw-bold" id="conf-score-val">0</h2>
+                    <span class="text-muted small">Head posture stability</span>
+                </div>
+            </div>
+            <!-- Eye contact -->
+            <div class="col">
+                <div class="glass-panel p-4 text-center">
+                    <h6 class="text-secondary mb-3">Eye Contact</h6>
+                    <h2 class="text-white fw-bold" id="eye-score-val">0</h2>
+                    <span class="text-muted small">Webcam focus tracking</span>
+                </div>
+            </div>
+            <!-- Sentiment -->
+            <div class="col">
+                <div class="glass-panel p-4 text-center">
+                    <h6 class="text-secondary mb-3">Sentiment</h6>
+                    <h2 class="text-white fw-bold" id="sent-score-val">0</h2>
+                    <span class="text-muted small">Polite & professional tone</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Suggestions and Detailed Feedback -->
+        <div class="row g-4 mb-4">
+            <!-- Expected Keywords Checklist -->
+            <div class="col-lg-6">
+                <div class="glass-panel p-4 h-100">
+                    <h5 class="text-white mb-3">Expected Keywords Analysis</h5>
+                    <p class="text-secondary small mb-3">Technical grading tracks key structural concepts found in your answer:</p>
+                    <div id="keywords-checklist-box" class="d-flex flex-wrap gap-2">
+                        <!-- Populated dynamically via main.js -->
+                    </div>
+                </div>
+            </div>
+            <!-- Answer Transcription -->
+            <div class="col-lg-6">
+                <div class="glass-panel p-4 h-100">
+                    <h5 class="text-white mb-3">Speech Transcription</h5>
+                    <p class="text-secondary small mb-3">Your answer as transcribed by the speech recognition engine:</p>
+                    <div id="transcription-text" class="bg-black bg-opacity-40 p-3 rounded font-monospace text-secondary small" style="max-height: 120px; overflow-y: auto; line-height: 1.5;">
+                        Loading transcription...
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-12">
+                <div class="glass-panel p-4">
+                    <h5 class="text-white mb-4">AI Recommendations & Suggestions</h5>
+                    <div class="bg-black bg-opacity-40 p-4 rounded border border-secondary border-opacity-10 text-secondary leading-relaxed" style="font-size: 1.05rem;" id="feedback-text">
+                        Loading detailed feedback recommendations...
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back Link -->
+        <div class="text-center mt-5">
+            <a href="dashboard.html" class="btn btn-secondary px-5">Back to Dashboard</a>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Core App JS Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        window.addEventListener("DOMContentLoaded", initResultsPage);
+    </script>
+</body>
+</html>

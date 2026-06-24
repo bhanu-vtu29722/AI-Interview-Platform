@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mock Interview Platform - Home</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AI Interview Prep</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-auth-section">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav-auth-section">
+                <!-- Navigation links dynamic replacement via main.js -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-center text-lg-start">
+        <div class="hero-glow"></div>
+        <div class="hero-glow-2"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title"><span class="gradient-text">Simulate Real Mock Interviews</span> with AI Assessment</h1>
+                    <p class="text-secondary fs-5 mb-4">Record your video response and receive detailed AI analytics on your technical answers, eye contact, sentiment, speaking speed, and filler words count.</p>
+                    <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+                        <a href="interview.html" class="btn btn-primary btn-lg">Start Mock Interview</a>
+                        <a href="#features" class="btn btn-secondary btn-lg">Explore Features</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0 text-center">
+                    <div class="glass-panel p-4 d-inline-block shadow-lg" style="max-width: 500px;">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=600&q=80" alt="Mock Interview" class="img-fluid rounded-3 mb-3 border border-secondary border-opacity-25" style="filter: brightness(0.95)">
+                        <div class="text-start">
+                            <span class="badge bg-success mb-2">Powered by NLP & CV</span>
+                            <h5 class="text-white">Continuous Feedback Engine</h5>
+                            <p class="text-muted small mb-0">Our virtual assistant tracks metrics automatically during each attempt to generate performance growth dashboards.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5 bg-secondary bg-opacity-25">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="text-primary font-monospace fw-bold uppercase">System Features</span>
+                <h2 class="text-white fs-1 mt-2">State-Of-The-Art Multi-Modal Analysis</h2>
+                <p class="text-secondary" style="max-width: 600px; margin: 0 auto;">We evaluate both verbal and non-verbal skills to ensure candidate readiness for placement exams.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- NLP Grade -->
+                <div class="col-md-4">
+                    <div class="glass-card h-100">
+                        <h4 class="text-white mb-3">Technical Answer NLP</h4>
+                        <p class="text-secondary small">Evaluates relevance, completeness, and keyword mapping compared to standard answers using Scikit-Learn TF-IDF similarity vectors.</p>
+                    </div>
+                </div>
+                <!-- Speech/Filler -->
+                <div class="col-md-4">
+                    <div class="glass-card h-100">
+                        <h4 class="text-white mb-3">Fluency & fillers</h4>
+                        <p class="text-secondary small">Tracks filler word rates (such as 'like', 'um', 'actually') and checks candidate speaking speed (WPM) to verify verbal clarity.</p>
+                    </div>
+                </div>
+                <!-- Facial / Eye contact -->
+                <div class="col-md-4">
+                    <div class="glass-card h-100">
+                        <h4 class="text-white mb-3">Expression & Eye Tracking</h4>
+                        <p class="text-secondary small">Analyzes face positioning and eye contact relative to the webcam using OpenCV Haar Cascades to check for focus and confidence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Team Work" class="img-fluid rounded-3 border border-secondary border-opacity-25">
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 ps-lg-5">
+                    <span class="text-primary font-monospace fw-bold">About the Platform</span>
+                    <h2 class="text-white fs-1 mt-2 mb-3">Targeted Career Development</h2>
+                    <p class="text-secondary">AI Interview Prep was designed to bridge the gap between technical competency and presentation skills. Mock placement exams help students identify weaknesses in SQL, Java, Python, OS, and HR categories, providing direct paths to success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-secondary bg-opacity-25 border-top border-secondary border-opacity-10">
+        <div class="container" style="max-width: 600px;">
+            <div class="text-center mb-4">
+                <h2 class="text-white fs-2">Have questions? Get in touch</h2>
+                <p class="text-secondary small">Send us feedback or inquiries about placement coaching programs.</p>
+            </div>
+            
+            <form class="glass-panel p-4">
+                <div class="mb-3">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" placeholder="John Doe">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Email address</label>
+                    <input type="email" class="form-control" placeholder="john@example.com">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Message</label>
+                    <textarea class="form-control" rows="4" placeholder="How can we help you?"></textarea>
+                </div>
+                <button type="button" class="btn btn-primary w-100" onclick="alert('Thank you for contacting us! We will reply shortly.')">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 text-center text-muted border-top border-secondary border-opacity-10 small">
+        <div class="container">
+            <p class="mb-0">© 2026 AI Mock Interview Preparation Platform. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Core App JS Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        window.addEventListener("DOMContentLoaded", initLandingPage);
+    </script>
+</body>
+</html>

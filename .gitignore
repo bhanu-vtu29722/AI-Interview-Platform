@@ -1,0 +1,22 @@
+# Maven build files
+**/target/
+*.class
+
+# Python virtual environment and caches
+**/venv/
+**/__pycache__/
+**/*.pyc
+**/temp_uploads/
+
+# Uploaded candidate media folders
+**/uploads/
+
+# Dependency files
+**/maven/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
